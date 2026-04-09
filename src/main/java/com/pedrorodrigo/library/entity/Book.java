@@ -50,4 +50,8 @@ public class Book {
     @Min(value = 0, message = "Available quantity cannot be negative")
     @Column(nullable = false)
     private int availableQuantity;
+
+    @OneToMany(fetch = FetchType.LAZY)
+    @JoinColumn(name = "loan_id")
+    private Loan loan;
 }
