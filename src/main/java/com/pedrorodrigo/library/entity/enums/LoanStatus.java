@@ -1,7 +1,8 @@
 package com.pedrorodrigo.library.entity.enums;
 
 public enum LoanStatus {
-    LOANED,
+    BORROWED,
     RETURNED,
-    OVERDUE
+    OVERDUE,
+    CANCELLED
 }
